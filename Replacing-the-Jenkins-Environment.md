@@ -14,6 +14,8 @@ In order to update/replace the Jenkins pipeline for the Honolulu Answers applica
 1. Go to the [Route53 Console](https://console.aws.amazon.com/route53)
 1. Click on the checkbox next to the *Domain Name* column in your Route 53 Hosted Zone. At Stelligent, we used : ```stelligent.com```. You'll need to use something different and for which you have access to the domain.
 1. Click the **Go To Record Sets** button.
-1. Click on the desired name. At Stelligent, we used : ```pipelinedemo.stelligent.com.```. You'll need to use something different and for which you have access to the domain.
+1. Click on the desired name or click the **Create Record Set** button to create your own. At Stelligent, we used : ```pipelinedemo.stelligent.com.```. You'll need to use something different and for which you have access to the domain.
+1. Enter your subdomain name.
+1. Choose the **A - IPv4 Address** from the dropdown
 1. Change the **Value** to the Public IP you copied in step #8
 1. Click **Save Record Set**
