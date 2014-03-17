@@ -18,4 +18,4 @@ In order to update/replace the Jenkins pipeline for the Honolulu Answers applica
 1. Enter your subdomain name.
 1. Choose the **A - IPv4 Address** from the dropdown
 1. Change the **Value** to the Public IP you copied in step #8
-1. Click **Save Record Set**
+1. If it's an existing record set, click the **Save Record Set** button. If it's a new record set, click the **Create** button.
