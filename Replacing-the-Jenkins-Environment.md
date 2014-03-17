@@ -13,7 +13,7 @@ In order to update/replace the Jenkins pipeline for the Honolulu Answers applica
 1. Copy the Public IP from the OpsWorks instance. The Public IP should look something like ```54.185.193.19```
 1. Go to the [Route53 Console](https://console.aws.amazon.com/route53)
 1. Click on the checkbox next to the *Domain Name* column in your Route 53 Hosted Zone. At Stelligent, we used : ```stelligent.com```. You'll need to use something different and for which you have access to the domain.
-1. Click **Go To Record Sets**
+1. Click the **Go To Record Sets** button.
 1. Click on the desired name. At Stelligent, we used : ```pipelinedemo.stelligent.com.```. You'll need to use something different and for which you have access to the domain.
 1. Change the **Value** to the Public IP you copied in step #8
 1. Click **Save Record Set**
