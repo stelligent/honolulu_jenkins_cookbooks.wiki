@@ -1,7 +1,7 @@
 Prerequisites:
 * You have the [AWS CLI tool installed and configured](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-set-up.html). See the **Prereqs** subsection of https://github.com/stelligent/honolulu_answers
 
-In order to update/replace the Jenkins pipeline for the honolulu application, follow these steps:
+In order to update/replace the Jenkins pipeline for the Honolulu Answers application, follow these steps:
 
 1. Checkout the Jenkins Cookbooks Repo: ```git clone https://github.com/stelligent/honolulu_jenkins_cookbooks.git```
 1. Navigate into the Jenkins cookbooks repository that you just cloned in step #1: ```cd honolulu_jenkins_cookbooks```
