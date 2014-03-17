@@ -15,5 +15,5 @@ In order to update/replace the Jenkins pipeline for the honolulu application, fo
 1. Click on your **Route53 Hosted Zone**. At Stelligent, we used : ```stelligent.com```. You'll need to use something different and for which you have access to the domain.
 1. Click **Go To Record Sets**
 1. Click on the desired name. At Stelligent, we used : ```pipelinedemo.stelligent.com.```. You'll need to use something different and for which you have access to the domain.
-1. Change the **Value** to the Public IP you copied in step #4
+1. Change the **Value** to the Public IP you copied in step #8
 1. Click **Save Record Set**
