@@ -6,7 +6,11 @@ In order to update/replace the Jenkins pipeline for the honolulu application, fo
 1. Checkout the Jenkins Cookbooks Repo: ```git clone https://github.com/stelligent/honolulu_jenkins_cookbooks.git```
 1. Navigate into the Jenkins cookbooks repository that you just cloned in step #1: ```cd honolulu_jenkins_cookbooks```
 1. Create a new jenkins environment: ```aws cloudformation create-stack --stack-name Honolulu-Jenkins --template-body "`cat jenkins.template`"  --disable-rollback  --timeout-in-minutes 60```
-1. Go to the [EC2 Console](https://console.aws.amazon.com/ec2) and copy the Public IP of the Jenkins Environment you just created in step #3. The Public IP should look something like ```54.185.193.19```
+1. After about 20 minutes, log into the [OpsWorks](http://console.aws.amazon.com/opsworks) console
+1. You should see an OpsWorks stack listed named **Honolulu Answers** -- click on it. If you see more than one listed (because you kicked it off a few times), they are listed in alphabetical-then-chronological order. So the last *Honolulu Answers* stack listed will be the most recent one.
+1. Click on **Instances** within the OpsWorks stack you selected.
+1. Once the Instance turns green and shows its status as *Online*,you can click the IP address link and the Jenkins dashboard will load.
+1. Copy the Public IP from the OpsWorks instance. The Public IP should look something like ```54.185.193.19```
 1. Go to the [Route53 Console](https://console.aws.amazon.com/route53)
 1. Click on your **Route53 Hosted Zone**. At Stelligent, we used : ```stelligent.com```. You'll need to use something different and for which you have access to the domain.
 1. Click **Go To Record Sets**
