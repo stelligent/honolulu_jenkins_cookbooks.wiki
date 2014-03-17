@@ -1,5 +1,5 @@
 Prerequisites:
-* You have the [AWS CLI tool installed and configured](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-set-up.html)
+* You have the [AWS CLI tool installed and configured](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-set-up.html). See the **Prereqs** subsection of https://github.com/stelligent/honolulu_answers
 
 In order to update/replace the Jenkins pipeline for the honolulu application, follow these steps:
 
