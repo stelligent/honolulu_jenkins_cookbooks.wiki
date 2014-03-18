@@ -1,4 +1,4 @@
-Prerequisites:
+#### Prerequisites
 * You have the [AWS CLI tool installed and configured](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-set-up.html). See the **Prereqs** subsection of https://github.com/stelligent/honolulu_answers
 
 In order to update/replace the Jenkins pipeline for the Honolulu Answers application, follow these steps:
@@ -19,3 +19,6 @@ In order to update/replace the Jenkins pipeline for the Honolulu Answers applica
 1. Choose the **A - IPv4 Address** from the dropdown
 1. Change the **Value** to the Public IP you copied in step #8
 1. If it's an existing record set, click the **Save Record Set** button. If it's a new record set, click the **Create** button.
+
+#### Screencast
+[![Jenkins CI Server](https://s3.amazonaws.com/stelligent_website/casestudies/jenkins_honolulu.jpg)](http://youtu.be/N8dRPW_NoHo)
