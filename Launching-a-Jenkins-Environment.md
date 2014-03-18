@@ -5,7 +5,7 @@ In order to update/replace the Jenkins pipeline for the Honolulu Answers applica
 
 1. Checkout the Jenkins Cookbooks Repo: ```git clone https://github.com/stelligent/honolulu_jenkins_cookbooks.git```
 1. Navigate into the Jenkins cookbooks repository that you just cloned in step #1: ```cd honolulu_jenkins_cookbooks```
-1. Create a new jenkins environment: ```aws cloudformation create-stack --stack-name Honolulu-Jenkins --template-body "`cat jenkins.template`"  --disable-rollback  --timeout-in-minutes 60```
+1. Create a new jenkins environment: ```aws cloudformation create-stack --stack-name Honolulu-Jenkins --template-body "`cat jenkins.template`"  --disable-rollback  --timeout-in-minutes 60``` *NOTE: To prevent OpsWorks errors, we've defaulted the instance size to ```c3.large```. You can find the CloudFormation code at [jenkins.template](https://github.com/stelligent/honolulu_jenkins_cookbooks/blob/master/jenkins.template)*.
 1. After about 20 minutes, log into the [OpsWorks](http://console.aws.amazon.com/opsworks) console
 1. You should see an OpsWorks stack listed named **Honolulu-Jenkins** (or whatever you entered on the command line in Step #3) -- click on it. If you see more than one listed (because you kicked it off a few times), they are listed in alphabetical-then-chronological order. So the last *Honolulu-Jenkins* stack listed will be the most recent one.
 1. Click on **Instances** within the OpsWorks stack you selected.
