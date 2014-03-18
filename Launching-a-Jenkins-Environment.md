@@ -21,4 +21,4 @@ In order to update/replace the Jenkins pipeline for the Honolulu Answers applica
 1. If it's an existing record set, click the **Save Record Set** button. If it's a new record set, click the **Create** button.
 
 #### Screencast
-[![Jenkins CI Server](https://s3.amazonaws.com/stelligent_website/casestudies/jenkins_honolulu.jpg)](http://youtu.be/N8dRPW_NoHo)
+[![Launch Honolulu App in AWS](https://s3.amazonaws.com/stelligent_website/casestudies/launch_honolulu_app.jpg)](http://youtu.be/80wVgZU2j_E)
