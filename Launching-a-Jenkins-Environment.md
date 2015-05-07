@@ -1,3 +1,8 @@
+#Deprecated:
+Please follow the one-button setup here:
+[honolulu-jenkins-cookbooks](https://github.com/stelligent/honolulu_jenkins_cookbooks)
+
+
 #### Prerequisites
 * You have the [AWS CLI tool installed and configured](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-set-up.html). See the **Prereqs** subsection of https://github.com/stelligent/honolulu_answers
 
